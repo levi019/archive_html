@@ -1,0 +1,97 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+#header {
+    font-family: sans-serif;
+    color: white;
+    background-color: #363628;
+    border-bottom: 3px solid rgb(253,187,5);
+}
+.container h1{
+    text-transform: uppercase;
+    padding: 25px 0px;
+    text-indent: 60px;
+    /* width: 70%; */
+    /* border: 1px solid red; */
+    display: inline-block;
+    
+}
+.container span {
+    color: rgb(253,187,5);
+}
+
+.container{
+    width: 80%;
+    margin: auto;
+}
+.navbar{
+    float: right;
+}
+.navbar li {
+    display: inline;
+}
+.navbar li a {
+    color: white;
+    text-decoration: none;
+    padding: 35px 10px;
+    display: inline-block;
+}
+.navbar li a:hover {
+    color: rgb(253,187,5);
+}
+
+#banner {
+    height: 100vh;
+    background-image: url("images/Free-Fire-2021-Update.jpg");/*C:/Users/123/Downloads/Downloads msetup*/
+    background-position: center center;
+    background-size: cover;
+    color: white;
+    font-family: sans-serif;
+    text-align: center;
+}
+#banner h1 {
+    font-size: 46px;
+    padding-top: 500px;
+}
+#banner2 {
+    height: 100vh;
+    background-image: url("images/Screenshot_20210414-220441_Free Fire.jpg");/*D:/B-ON/Redmi 9A/Gallery/cloud/owner/free fire*/
+    background-position: center center;
+    background-size: cover;
+    color: white;
+    font-family: sans-serif;
+    text-align: center;
+}
+#banner2 h1 {
+    font-size: 46px;
+    padding-top: 500px;
+}
+/* weapon */
+#weapon1 {
+    height: 100vh;
+    background-image: url("images/Screenshot_2021-08-04-18-29-14-565_com.dts.freefireth.jpg");/*D:/B-ON/Redmi 9A/Gallery/cloud/owner/free fire*/
+    background-position: center center;
+    background-size: cover;
+    color: white;
+    font-family: sans-serif;
+    text-align: center;
+}
+#weapon1 h1 {
+    font-size: 46px;
+    padding-top: 600px;
+}
+/* Victory */
+#victory1 {
+    height: 100vh;
+    background-image: url("images/Screenshot_2021-07-25-11-17-40-563_com.dts.freefireth.jpg");/*D:/B-ON/Redmi 9A/Gallery/cloud/owner/free fire*/
+    background-position: center center;
+    background-size: cover;
+    color: white;
+    font-family: sans-serif;
+    text-align: center;
+}
+#victory1 h1 {
+    font-size: 46px;
+    padding-top: 500px;
+}

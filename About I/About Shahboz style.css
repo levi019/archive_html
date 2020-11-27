@@ -1,0 +1,23 @@
+body {
+      background-image: url('QMUrN8szCBNZkQe3adX83L.jpg');
+      background-size: cover;       
+      background-repeat: no-repeat; /* Takrorlanmasligi */
+      display: flex;
+      flex-direction: column;       /* Text pastga bir nechta qatorda bo‘lishi uchun */
+      color: white;                 /* Matn rangi, kerak bo‘lsa o‘zgartiring */
+      text-align: center;
+      /* text-shadow: 0px 0px 10px black;  */
+    }
+	
+.about {
+	
+	/*font-family: ;*/
+	color: rgb(255, 0, 128);
+	text-align: center;
+	text-shadow: 0px 0px 10px blue;
+}
+.text1 {
+	
+	text-align: justify;
+	text-indent: 30px;
+}
